@@ -5,7 +5,7 @@ import Link from "next/link";
 import { ArrowRight, FileText } from "lucide-react";
 
 import { Card, CardTitle } from "@/components/ui/card";
-import { tradingNoteTitles } from "@/lib/trading-note-titles";
+import { tradingNoteDates, tradingNoteTitles } from "@/lib/trading-note-titles";
 
 function titleFromSlug(slug: string) {
   return slug
@@ -23,7 +23,7 @@ function getNotes() {
   );
 
   function collectNotes(directory: string, segments: string[] = []) {
-    const notes: { href: string; title: string }[] = [];
+    const notes: { href: string; title: string; date?: string }[] = [];
 
     for (const entry of readdirSync(directory, { withFileTypes: true })) {
       // Private folders, parallel routes, and dynamic routes aren't note links.
@@ -38,6 +38,7 @@ function getNotes() {
         notes.push({
           href: `/trading-notes/${notePath}`,
           title: tradingNoteTitles[notePath] ?? titleFromSlug(entry.name),
+          date: tradingNoteDates[notePath],
         });
       }
 
@@ -66,9 +67,14 @@ export default function TradingNotesList() {
               <FileText className="h-4 w-4" />
             </div>
 
-            <CardTitle className="min-w-0 flex-1 text-base leading-snug">
-              {note.title}
-            </CardTitle>
+            <div className="min-w-0 flex-1">
+              {note.date && (
+                <time dateTime={note.date} className="mb-1 block text-xs tabular-nums text-muted-foreground">
+                  {note.date}
+                </time>
+              )}
+              <CardTitle className="text-base leading-snug">{note.title}</CardTitle>
+            </div>
 
             <ArrowRight className="h-4 w-4 shrink-0 text-muted-foreground transition-transform group-hover:translate-x-1 group-hover:text-primary" />
           </Card>

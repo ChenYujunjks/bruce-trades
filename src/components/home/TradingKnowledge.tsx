@@ -11,27 +11,27 @@ const categories = [
     topics: [
       {
         title: "Trade Notes",
-        href: "/trading/notes",
+        href: "/trading-concept/notes",
         description: "Personal trading notes, setups, execution reviews, and lessons learned.",
       },
       {
         title: "SSL Reaction",
-        href: "/trading/notes/ssl-reaction",
+        href: "/trading-concept/notes/ssl-reaction",
         description: "SSL 扫荡反应的两种市场反应模型",
       },
       {
         title: "Long Lower Shadow",
-        href: "/trading/notes/long-lower-shadow",
+        href: "/trading-concept/notes/long-lower-shadow",
         description: "Sweep Reclaim 长下影线与假跌破收回模型",
       },
       {
         title: "Reversal Patterns",
-        href: "/trading/notes/reversal-patterns",
+        href: "/trading-concept/notes/reversal-patterns",
         description: "Double Bottom / Inverse Head and Shoulders 双底与头肩底反转模型",
       },
       {
         title: "Trading Models",
-        href: "/trading/notes/trading-models",
+        href: "/trading-concept/notes/trading-models",
         description: "Funding Trap / FVG Continuation / Absorption 多指标组合交易模型",
       },
     ],
@@ -41,27 +41,27 @@ const categories = [
     topics: [
       {
         title: "SMC / ICT Overview",
-        href: "/trading/page",
+        href: "/trading-concept/page",
         description: "聪明钱与流动性框架：市场结构、订单块与交易确认逻辑",
       },
       {
         title: "Liquidity",
-        href: "/trading/liquidity",
+        href: "/trading-concept/liquidity",
         description: "BSL / SSL, liquidity sweeps, stop hunts, and reversal logic.",
       },
       {
         title: "BSL Model",
-        href: "/trading/bsl",
+        href: "/trading-concept/bsl",
         description: "Buy-side liquidity model and sweep-reclaim setups.",
       },
       {
         title: "FVG",
-        href: "/trading/fvg-model",
+        href: "/trading-concept/fvg-model",
         description: "ICT imbalance zones for liquidity-sweep pullbacks and displacement validation.",
       },
       {
         title: "SMT",
-        href: "/trading/smt",
+        href: "/trading-concept/smt",
         description: "Smart Money Technique notes for divergence between correlated markets.",
       },
     ],
@@ -71,27 +71,27 @@ const categories = [
     topics: [
       {
         title: "Top Trader Long Short Ratio",
-        href: "/trading/top-trader-long-short-ratio",
+        href: "/trading-concept/top-trader-long-short-ratio",
         description: "大户多空比",
       },
       {
         title: "Open Interest",
-        href: "/trading/oi",
+        href: "/trading-concept/oi",
         description: "Judge whether price movement is driven by new positions or position release.",
       },
       {
         title: "Funding Rate",
-        href: "/trading/funding-rates",
+        href: "/trading-concept/funding-rates",
         description: "Understand market crowding, long/short bias, and liquidation risk.",
       },
       {
         title: "Delta",
-        href: "/trading/delta",
+        href: "/trading-concept/delta",
         description: "Analyze aggressive buying and selling pressure behind price moves.",
       },
       {
         title: "CVD",
-        href: "/trading/cvd",
+        href: "/trading-concept/cvd",
         description: "Cumulative Volume Delta, divergence, and order flow confirmation.",
       },
     ],

@@ -16,7 +16,7 @@ export default function Hero() {
         整理交易笔记与个人想法，也留下实盘中的判断、情绪和经验。
         从观察到执行，再回到复盘，让每一次经历都有迹可循。
       </p>
-      <Link href="/trading/notes" className="mt-8 inline-flex items-center gap-3 rounded-full bg-foreground px-6 py-3 text-sm font-medium text-background transition-opacity hover:opacity-80 hover:no-underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring">
+      <Link href="/trading-concept/notes" className="mt-8 inline-flex items-center gap-3 rounded-full bg-foreground px-6 py-3 text-sm font-medium text-background transition-opacity hover:opacity-80 hover:no-underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring">
         阅读交易笔记 <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
       </Link>
     </section>

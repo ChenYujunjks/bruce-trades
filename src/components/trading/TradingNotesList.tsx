@@ -18,7 +18,7 @@ function getNotes() {
     process.cwd(),
     "src",
     "app",
-    "trading",
+    "trading-concept",
     "notes",
   );
 
@@ -35,7 +35,7 @@ function getNotes() {
 
       if (nextSegments.length && existsSync(join(childDirectory, "page.tsx"))) {
         notes.push({
-          href: `/trading/notes/${nextSegments.join("/")}`,
+          href: `/trading-concept/notes/${nextSegments.join("/")}`,
           title: titleFromSlug(nextSegments[nextSegments.length - 1]),
         });
       }

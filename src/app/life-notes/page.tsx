@@ -6,12 +6,8 @@ import { ArrowRight, FileText } from "lucide-react";
 import { Card, CardTitle } from "@/components/ui/card";
 
 const noteTitles: Record<string, string> = {
-  "2026-fall": "2026 年秋季预算：九月底前的开支与搬家储备",
-  compound: "十万美元交易账户：如何管理风险与复利",
   ethbtc: "比特币熊市中，以太坊会重现 2022 年的相对强势吗？",
   hyper: "加密监管收紧时，中心化与去中心化交易所有何不同？",
-  nvidia: "如何检查英伟达游戏滤镜是否开启",
-  "rent-plan": "三种合租方案：九个月能省多少钱？",
   rwa: "现实资产上链：哪些代币能捕获增长价值？",
   stipend: "津贴记录",
 };

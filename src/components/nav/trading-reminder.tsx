@@ -1,21 +1,16 @@
-import { Compass } from "lucide-react";
+const reminders = ["关键位置", "关键信号", "心态管理", "仓位管理"];
 
 export default function TradingReminder() {
   return (
     <aside
       aria-label="交易指南针"
-      className="border-t border-emerald-200/60 bg-emerald-50 text-emerald-950 dark:border-emerald-800/50 dark:bg-[#112a26] dark:text-emerald-50"
+      className="col-span-2 row-start-2 rounded-lg bg-emerald-100 px-2 py-2 sm:px-6 lg:col-span-1 lg:col-start-2 lg:row-start-1 dark:bg-emerald-950"
     >
-      <div className="container mx-auto flex items-center justify-center gap-4 px-4 py-2.5 sm:gap-6">
-        <span className="flex shrink-0 items-center gap-2 text-emerald-700 dark:text-emerald-200">
-          <Compass className="h-4 w-4" aria-hidden="true" />
-          <span className="hidden text-xs font-medium sm:inline">交易指南针</span>
-        </span>
-        <div className="flex flex-wrap justify-center gap-x-6 gap-y-1 text-xs font-medium tracking-wider sm:text-sm">
-          <span className="flex gap-4"><span>关键位置</span><span>关键信号</span></span>
-          <span className="flex gap-4"><span>心态管理</span><span>仓位管理</span></span>
-        </div>
-      </div>
+      <ul className="flex flex-wrap justify-center gap-x-4 gap-y-1 text-sm font-bold tracking-wide text-emerald-800 sm:gap-x-10 sm:text-base lg:gap-x-12 xl:gap-x-16 dark:text-emerald-200">
+        {reminders.map((reminder) => (
+          <li key={reminder} className="whitespace-nowrap">{reminder}</li>
+        ))}
+      </ul>
     </aside>
   );
 }

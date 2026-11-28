@@ -4,7 +4,6 @@ import "./globals.css";
 import { ThemeProvider } from "next-themes";
 import ThemeToggle from "@/components/nav/themetoggle";
 import TradingReminder from "@/components/nav/trading-reminder";
-import { NavigationMenuDemo } from "@/components/nav/navigation-menu";
 import { Toaster } from "@/components/ui/sonner";
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 
@@ -33,19 +32,20 @@ export default function RootLayout({
               border-b border-[--color-card-border]
             "
           >
-            <div className="relative z-10 container mx-auto p-4 ">
-              <div className="flex flex-wrap items-center justify-between gap-4 w-full">
+            <div className="relative z-10 container mx-auto px-4 py-3 sm:px-6 sm:py-4">
+              <div className="grid grid-cols-[1fr_auto] items-center gap-x-4 gap-y-3 lg:grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)]">
                 <Link
                   href="/"
-                  className="text-lg font-semibold tracking-tight text-[--color-foreground] hover:text-[--color-brand] transition"
+                  className="justify-self-start text-lg font-semibold tracking-tight text-foreground transition hover:text-emerald-700 dark:hover:text-emerald-200"
                 >
                   Bruce Trades
                 </Link>
-                <NavigationMenuDemo />
-                <ThemeToggle />
+                <TradingReminder />
+                <div className="col-start-2 row-start-1 justify-self-end lg:col-start-3">
+                  <ThemeToggle />
+                </div>
               </div>
             </div>
-            <TradingReminder />
           </header>
 
           <main className="flex-1 container mx-auto p-6">{children}</main>

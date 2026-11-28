@@ -9,6 +9,7 @@ const noteTitles: Record<string, string> = {
   ethbtc: "比特币熊市中，以太坊会重现 2022 年的相对强势吗？",
   hyper: "加密监管收紧时，中心化与去中心化交易所有何不同？",
   rwa: "现实资产上链：哪些代币能捕获增长价值？",
+  "trading-models": "三个交易模型：资金费率陷阱、缺口延续与吸收",
   stipend: "津贴记录",
 };
 

@@ -32,8 +32,8 @@ const categories = [
         description: "Double Bottom / Inverse Head and Shoulders 双底与头肩底反转模型",
       },
       {
-        title: tradingNoteTitles["trading-models"],
-        href: "/trading-notes/trading-models",
+        title: "三个交易模型：资金费率陷阱、缺口延续与吸收",
+        href: "/life-notes/trading-models",
         description: "Funding Trap / FVG Continuation / Absorption 多指标组合交易模型",
       },
     ],

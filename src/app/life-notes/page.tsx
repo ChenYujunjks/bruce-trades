@@ -6,11 +6,14 @@ import { ArrowRight, FileText } from "lucide-react";
 import { Card, CardTitle } from "@/components/ui/card";
 
 const noteTitles: Record<string, string> = {
-  "2026-fall": "2026 Fall",
-  ethbtc: "ETH/BTC Bear-Market Relative Strength",
-  stipend: "Stipend Page",
-  "rent-plan": "Rent Plan",
-  nvidia: "NVIDIA Filter Guide",
+  "2026-fall": "2026 年秋季预算：九月底前的开支与搬家储备",
+  compound: "十万美元交易账户：如何管理风险与复利",
+  ethbtc: "比特币熊市中，以太坊会重现 2022 年的相对强势吗？",
+  hyper: "加密监管收紧时，中心化与去中心化交易所有何不同？",
+  nvidia: "如何检查英伟达游戏滤镜是否开启",
+  "rent-plan": "三种合租方案：九个月能省多少钱？",
+  rwa: "现实资产上链：哪些代币能捕获增长价值？",
+  stipend: "津贴记录",
 };
 
 function titleFromSlug(slug: string) {
@@ -21,7 +24,7 @@ function titleFromSlug(slug: string) {
 }
 
 function getNotes() {
-  const notesDirectory = join(process.cwd(), "src", "app", "notes");
+  const notesDirectory = join(process.cwd(), "src", "app", "life-notes");
 
   return readdirSync(notesDirectory, { withFileTypes: true })
     .filter(
@@ -30,15 +33,15 @@ function getNotes() {
         existsSync(join(notesDirectory, entry.name, "page.tsx")),
     )
     .map((entry) => ({
-      href: `/notes/${entry.name}`,
+      href: `/life-notes/${entry.name}`,
       title: noteTitles[entry.name] ?? titleFromSlug(entry.name),
     }))
-    .sort((a, b) => a.title.localeCompare(b.title));
+    .sort((a, b) => a.title.localeCompare(b.title, "zh-CN"));
 }
 
 export const metadata = {
-  title: "Notes | Bruce Chen",
-  description: "Browse all personal notes.",
+  title: "生活笔记 | Bruce Chen",
+  description: "记录生活安排、技术问题和个人研究。",
 };
 
 export default function NotesPage() {
@@ -50,18 +53,14 @@ export default function NotesPage() {
         <div className="mb-3 flex h-10 w-10 items-center justify-center rounded-xl bg-primary/10 text-primary">
           <FileText className="h-5 w-5" />
         </div>
-        <p className="mb-2 text-sm font-medium uppercase tracking-[0.2em] text-muted-foreground">
-          Personal
-        </p>
-        <h1 className="text-4xl font-bold tracking-tight md:text-5xl">Notes</h1>
+        <h1 className="text-4xl font-bold tracking-tight md:text-5xl">生活笔记</h1>
         <p className="mt-4 max-w-2xl text-base leading-7 text-muted-foreground">
-          All personal notes are collected here. Choose a folder below to open
-          its page.
+          记录生活安排、技术问题和个人研究。
         </p>
       </section>
 
       <section
-        aria-label="Note folders"
+        aria-label="生活笔记目录"
         className="grid gap-3"
       >
         {notes.map((note) => (
@@ -75,7 +74,7 @@ export default function NotesPage() {
                 <FileText className="h-4 w-4" />
               </div>
 
-              <CardTitle className="min-w-0 flex-1 truncate text-base">
+              <CardTitle className="min-w-0 flex-1 text-base leading-snug">
                 {note.title}
               </CardTitle>
 

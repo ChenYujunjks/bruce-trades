@@ -5,11 +5,11 @@
 ## 内容
 
 - 首页：网站介绍、十六字交易指南针和笔记入口。
-- `/trading/notes`：静态交易笔记索引。
+- `/trading-notes`：静态交易笔记索引。
 - `/trading/*`：市场结构、SMC / ICT、流动性和衍生品相关笔记。
-- `/notes`：个人笔记索引，构建时扫描 `src/app/notes` 下包含 `page.tsx` 的子目录。
+- `/life-notes`：个人笔记索引，构建时扫描 `src/app/life-notes` 下包含 `page.tsx` 的子目录。
 
-新增个人笔记时，创建 `src/app/notes/new-note/page.tsx`，对应路由为 `/notes/new-note`。
+新增个人笔记时，创建 `src/app/life-notes/new-note/page.tsx`，对应路由为 `/life-notes/new-note`。
 
 ## 技术栈
 

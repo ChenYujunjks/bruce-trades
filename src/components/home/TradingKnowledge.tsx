@@ -5,92 +5,94 @@ import Link from "next/link";
 import { ArrowLeft, BookOpen, ChevronRight } from "lucide-react";
 import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover";
 
+import { tradingNoteTitles } from "@/lib/trading-note-titles";
+
 const categories = [
   {
-    title: "Market Structure",
+    title: "市场结构",
     topics: [
       {
-        title: "Trade Notes",
-        href: "/trading-concept/notes",
+        title: "交易笔记与复盘",
+        href: "/trading-notes",
         description: "Personal trading notes, setups, execution reviews, and lessons learned.",
       },
       {
-        title: "SSL Reaction",
-        href: "/trading-concept/notes/ssl-reaction",
+        title: tradingNoteTitles["ssl-reaction"],
+        href: "/trading-notes/ssl-reaction",
         description: "SSL 扫荡反应的两种市场反应模型",
       },
       {
-        title: "Long Lower Shadow",
-        href: "/trading-concept/notes/long-lower-shadow",
+        title: tradingNoteTitles["long-lower-shadow"],
+        href: "/trading-notes/long-lower-shadow",
         description: "Sweep Reclaim 长下影线与假跌破收回模型",
       },
       {
-        title: "Reversal Patterns",
-        href: "/trading-concept/notes/reversal-patterns",
+        title: tradingNoteTitles["reversal-patterns"],
+        href: "/trading-notes/reversal-patterns",
         description: "Double Bottom / Inverse Head and Shoulders 双底与头肩底反转模型",
       },
       {
-        title: "Trading Models",
-        href: "/trading-concept/notes/trading-models",
+        title: tradingNoteTitles["trading-models"],
+        href: "/trading-notes/trading-models",
         description: "Funding Trap / FVG Continuation / Absorption 多指标组合交易模型",
       },
     ],
   },
   {
-    title: "SMC / ICT",
+    title: "聪明钱与 ICT",
     topics: [
       {
-        title: "SMC / ICT Overview",
+        title: "聪明钱与 ICT 框架概览",
         href: "/trading-concept/page",
         description: "聪明钱与流动性框架：市场结构、订单块与交易确认逻辑",
       },
       {
-        title: "Liquidity",
+        title: "流动性与扫单",
         href: "/trading-concept/liquidity",
         description: "BSL / SSL, liquidity sweeps, stop hunts, and reversal logic.",
       },
       {
-        title: "BSL Model",
+        title: "买方流动性扫单模型",
         href: "/trading-concept/bsl",
         description: "Buy-side liquidity model and sweep-reclaim setups.",
       },
       {
-        title: "FVG",
+        title: "公允价值缺口",
         href: "/trading-concept/fvg-model",
         description: "ICT imbalance zones for liquidity-sweep pullbacks and displacement validation.",
       },
       {
-        title: "SMT",
+        title: "关联市场背离",
         href: "/trading-concept/smt",
         description: "Smart Money Technique notes for divergence between correlated markets.",
       },
     ],
   },
   {
-    title: "Derivatives Flow",
+    title: "衍生品资金流",
     topics: [
       {
-        title: "Top Trader Long Short Ratio",
+        title: "大户多空比",
         href: "/trading-concept/top-trader-long-short-ratio",
         description: "大户多空比",
       },
       {
-        title: "Open Interest",
+        title: "未平仓量",
         href: "/trading-concept/oi",
         description: "Judge whether price movement is driven by new positions or position release.",
       },
       {
-        title: "Funding Rate",
+        title: "资金费率",
         href: "/trading-concept/funding-rates",
         description: "Understand market crowding, long/short bias, and liquidation risk.",
       },
       {
-        title: "Delta",
+        title: "主动买卖量差",
         href: "/trading-concept/delta",
         description: "Analyze aggressive buying and selling pressure behind price moves.",
       },
       {
-        title: "CVD",
+        title: "累计成交量差",
         href: "/trading-concept/cvd",
         description: "Cumulative Volume Delta, divergence, and order flow confirmation.",
       },

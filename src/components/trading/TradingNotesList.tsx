@@ -5,6 +5,7 @@ import Link from "next/link";
 import { ArrowRight, FileText } from "lucide-react";
 
 import { Card, CardTitle } from "@/components/ui/card";
+import { tradingNoteTitles } from "@/lib/trading-note-titles";
 
 function titleFromSlug(slug: string) {
   return slug
@@ -18,8 +19,7 @@ function getNotes() {
     process.cwd(),
     "src",
     "app",
-    "trading-concept",
-    "notes",
+    "trading-notes",
   );
 
   function collectNotes(directory: string, segments: string[] = []) {
@@ -34,9 +34,10 @@ function getNotes() {
       const childDirectory = join(directory, entry.name);
 
       if (nextSegments.length && existsSync(join(childDirectory, "page.tsx"))) {
+        const notePath = nextSegments.join("/");
         notes.push({
-          href: `/trading-concept/notes/${nextSegments.join("/")}`,
-          title: titleFromSlug(nextSegments[nextSegments.length - 1]),
+          href: `/trading-notes/${notePath}`,
+          title: tradingNoteTitles[notePath] ?? titleFromSlug(entry.name),
         });
       }
 
@@ -46,7 +47,7 @@ function getNotes() {
     return notes;
   }
 
-  return collectNotes(notesDirectory).sort((a, b) => a.title.localeCompare(b.title));
+  return collectNotes(notesDirectory).sort((a, b) => a.title.localeCompare(b.title, "zh-CN"));
 }
 
 export default function TradingNotesList() {
@@ -65,7 +66,7 @@ export default function TradingNotesList() {
               <FileText className="h-4 w-4" />
             </div>
 
-            <CardTitle className="min-w-0 flex-1 truncate text-base">
+            <CardTitle className="min-w-0 flex-1 text-base leading-snug">
               {note.title}
             </CardTitle>
 

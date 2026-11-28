@@ -44,7 +44,7 @@ const principles = [
 ];
 
 export const metadata = {
-  title: "My Trading Notes | Bruce Chen",
+  title: "交易笔记与复盘 | Bruce Chen",
   description: "我的交易原则、交易纪律、风险管理与个人交易笔记。",
 };
 
@@ -56,6 +56,7 @@ export default function MyNotesPage() {
         <div className="mb-3 flex h-10 w-10 items-center justify-center rounded-xl bg-primary/10 text-primary">
           <FileText className="h-5 w-5" />
         </div>
+        <h1 className="text-4xl font-bold tracking-tight md:text-5xl">交易笔记与复盘</h1>
 
         <p className="mt-4 max-w-2xl text-base leading-7 text-muted-foreground">
           记录我的交易原则、风险管理、交易纪律，以及我对市场结构和交易行为的持续理解。
@@ -66,7 +67,7 @@ export default function MyNotesPage() {
       <section className="mb-14">
         <div className="mb-5">
           <p className="text-sm font-medium uppercase tracking-[0.2em] text-muted-foreground">
-            Core Principles
+            交易原则
           </p>
 
           <h2 className="mt-2 text-2xl font-semibold tracking-tight">
@@ -122,11 +123,8 @@ export default function MyNotesPage() {
       </section>
 
       {/* Notes */}
-      <section aria-label="Note folders">
+      <section aria-label="交易笔记目录">
         <div className="mb-5">
-          <p className="text-sm font-medium uppercase tracking-[0.2em] text-muted-foreground">
-            Knowledge Base
-          </p>
 
           <h2 className="mt-2 text-2xl font-semibold tracking-tight">
             我的交易笔记
